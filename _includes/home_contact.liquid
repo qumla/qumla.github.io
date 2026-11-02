@@ -3,7 +3,7 @@
   <address>
     <dl>
       <dt>Email</dt>
-      <dd><a href="mailto:{{ site.data.socials.email }}">{{ site.data.socials.email }}</a></dd>
+      <dd>{{ site.data.socials.email | replace: '@', '(at)' }}</dd>
       <dt>Office</dt>
       <dd>
         Dasan Hall 212B, Sejong University
