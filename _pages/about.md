@@ -8,6 +8,7 @@ og_image: https://qumla.github.io/assets/img/qumla-full.png
 subtitle:
 selected_papers: true
 social: false
+contact: true
 announcements:
   enabled: true
   scrollable: false
@@ -125,6 +126,38 @@ latest_posts:
   html[data-theme="dark"] .qumla-intro-card {
     background: linear-gradient(135deg, rgba(42, 157, 159, 0.16), rgba(235, 222, 194, 0.07));
     box-shadow: 0 18px 45px rgba(0, 0, 0, 0.25);
+  }
+
+  .qumla-contact {
+    margin-top: 2.5rem;
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--global-divider-color);
+  }
+
+  .qumla-contact address {
+    font-style: normal;
+  }
+
+  .qumla-contact dl {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 0.65rem 1.5rem;
+    margin: 1rem 0 0;
+  }
+
+  .qumla-contact dt {
+    font-weight: 600;
+  }
+
+  .qumla-contact dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .qumla-contact .qumla-office-ko {
+    display: block;
+    margin-top: 0.2rem;
+    font-size: 0.9rem;
   }
 
   @media (max-width: 1080px) {
